@@ -1,0 +1,24 @@
+seccion,metrica,valor
+1,"VaR99 (ínfimo, k=990) sobre 1000 pérdidas",0.02527423375
+1,VaR99 portafolio (muestra completa),0.024446145
+1,ES99 portafolio (muestra completa),0.03165229796875
+1,Máximo drawdown portafolio,0.17111379308407174
+2,"Volatilidad de 2 activos (10%, rho=0.5, 50/50)",0.08660254037844388
+2,sigma(X+Y) con datos simulados,0.015598133394235995
+2,sigma(X)+sigma(Y) con datos simulados,0.020927301787757053
+2,VaR95 crédito individual,0.0
+2,VaR95 de la suma de 2 créditos,100.0
+2,ES95 individual,80.0
+2,ES95 de la suma,103.20000000000002
+3,"MAE de [1,1,1,10]",3.25
+3,"RMSE de [1,1,1,10]",5.07444578254611
+4,Suma parcial n=200 (i=5%),19.998843434637408
+4,Límite teórico 1/i,20.0
+4,Error |S_200 - 1/i|,0.0011565653625922323
+5,"VaR99 verdadero N(0,1)",2.3263478740408408
+5,VaR99 estimado con 1e6 escenarios,2.3291052938829413
+5,Error absoluto con 1e6 escenarios,0.002757419842100539
+6,Volatilidad anual portafolio igualponderado,0.1385205023105838
+6,Volatilidad anual mínima (long-only),0.10426325590680126
+6,"Mejor volatilidad entre 50,000 portafolios aleatorios",0.10551102424215529
+7,Curtosis en exceso del portafolio,2.2174673056232477
